@@ -1,1 +1,1 @@
-Welcome to the go_snippet wiki3!
+Welcome to the go_snippet wiki4!
